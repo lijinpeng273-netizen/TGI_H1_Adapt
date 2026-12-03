@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="H1 h1_data">
+  <include file="robot.xml" />
+  <include file="../scene.xml" />
+</mujoco>
